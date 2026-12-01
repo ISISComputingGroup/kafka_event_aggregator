@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           submodules: 'recursive'
-      - uses: Nugine/setup-flatc@87c2f5328c9d49c3fb34781d56a434d0d0bc2508
+      - uses: Nugine/setup-flatc@c7232aea003861b6c1bdde4dd194991f46d19e18
         with:
           version: "25.12.19"
       - name: install stable rust
